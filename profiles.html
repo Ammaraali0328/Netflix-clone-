@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Clone - Who's Watching?</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="icon" type="image/png" href="https://assets.nflxext.com/us/ffe/siteui/common/icons/nficon2016.ico">
+</head>
+
+<body class="profiles-body">
+
+    <div class="login-nav">
+        <a href="#" class="nav-logo" style="font-size: 30px;">NETFLIX</a>
+    </div>
+
+    <h1 class="profiles-title">Who's watching?</h1>
+
+    <div class="profiles-container">
+        <!-- Profile 1 -->
+        <div class="profile-card" onclick="selectProfile('User')">
+            <div class="profile-avatar"
+                style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/0/0b/Netflix-avatar.png');">
+            </div>
+            <div class="profile-name">User 1</div>
+        </div>
+
+        <!-- Profile 2 -->
+        <div class="profile-card" onclick="selectProfile('Kids')">
+            <div class="profile-avatar"
+                style="background-image: url('https://ih0.redbubble.net/image.618427277.3222/flat,1000x1000,075,f.u2.jpg');">
+            </div>
+            <div class="profile-name">Kids</div>
+        </div>
+
+        <!-- Profile 3 -->
+        <div class="profile-card" onclick="selectProfile('Guest')">
+            <div class="profile-avatar"
+                style="background-image: url('https://pro2-bar-s3-cdn-cf1.myportfolio.com/dddb0c1b4ab6fd3623dd5193a879b682/980320eb-7d69-4448-9115-4d3725f1efdf_rw_600.png?h=62b085310d37e6433e5bd030098f98c8');">
+            </div>
+            <div class="profile-name">Guest</div>
+        </div>
+    </div>
+
+    <button class="manage-btn">Manage Profiles</button>
+
+    <script>
+        function selectProfile(name) {
+            // In a real app, save session here
+            console.log(`Selected profile: ${name}`);
+            window.location.href = 'index.html';
+        }
+    </script>
+</body>
+
+</html>

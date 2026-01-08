@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Clone</title>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="icon" type="image/png" href="https://assets.nflxext.com/us/ffe/siteui/common/icons/nficon2016.ico">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <div class="navbar" id="navbar">
+        <div class="nav-left">
+            <a href="#" class="nav-logo">NETFLIX</a>
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">TV Shows</a></li>
+                <li><a href="#">Movies</a></li>
+                <li><a href="#">New & Popular</a></li>
+                <li><a href="#">My List</a></li>
+            </ul>
+        </div>
+        <div class="nav-right">
+            <div class="search-container">
+                <i class="fas fa-search" id="search-icon" style="color: white; cursor: pointer;"></i>
+                <input type="text" id="search-input" class="search-input" placeholder="Titles, people, genres">
+            </div>
+            <i class="fas fa-bell" style="color: white; cursor: pointer;"></i>
+            <div class="nav-avatar">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Netflix-avatar.png" alt="Avatar"
+                    style="height: 30px; border-radius: 4px; cursor: pointer;">
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <header class="hero" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-left-vignette"></div>
+        <div class="hero-content">
+            <img src="" alt="Title" class="hero-title-img" id="hero-title-img">
+            <p class="hero-desc" id="hero-desc">Loading...</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary">
+                    <i class="fas fa-play"></i> Play
+                </button>
+                <button class="btn btn-secondary">
+                    <i class="fas fa-info-circle"></i> More Info
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Results Container (Hidden by default) -->
+    <div id="search-results" class="search-results-container hidden"></div>
+
+    <!-- Main Content -->
+    <div id="movies-container" style="margin-top: -100px; position: relative; z-index: 10;">
+        <!-- Rows will be injected here by JS -->
+    </div>
+
+    <!-- Footer -->
+    <footer style="padding: 50px; color: grey; font-size: 0.8rem; text-align: center;">
+        <p>Built for educational purposes.</p>
+        <p>&copy; 2024 Netflix Clone</p>
+    </footer>
+
+    <!-- Movie Detail Modal -->
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="modal">
+            <button class="modal-close" onclick="closeModal()">&times;</button>
+
+            <!-- Video Player (Hidden by default) -->
+            <div id="video-container" class="hidden" style="width:100%; height:400px; background:black;">
+                <video id="modal-video" controls style="width:100%; height:100%;" controlsList="nodownload">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+
+            <div id="modal-content-area">
+                <div class="modal-banner" id="modal-banner"></div>
+                <div class="modal-content">
+                    <div class="modal-info">
+                        <div class="modal-stats">
+                            <span class="modal-match" id="modal-match">98% Match</span>
+                            <span id="modal-year">2022</span>
+                            <span style="border: 1px solid grey; padding: 0 5px; font-size: 0.7rem;">HD</span>
+                        </div>
+                        <h2 id="modal-title" style="margin-bottom: 10px; color: white;">Title</h2>
+                        <p class="modal-desc" id="modal-desc">Description goes here...</p>
+                        <div class="modal-btn-area">
+                            <button class="btn btn-primary" id="modal-play-btn" style="padding: 0.5rem 1.5rem;"><i
+                                    class="fas fa-play"></i> Play</button>
+                            <button class="btn btn-secondary" style="padding: 0.5rem 1.5rem;"><i
+                                    class="fas fa-plus"></i> My List</button>
+                        </div>
+                    </div>
+                    <div class="modal-side">
+                        <p>Genres: <span id="modal-genres">Action</span></p>
+                        <p style="margin-top: 10px;">Original Language: <span>English</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>

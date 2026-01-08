@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Clone - Login</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="icon" type="image/png" href="https://assets.nflxext.com/us/ffe/siteui/common/icons/nficon2016.ico">
+</head>
+
+<body class="login-body">
+
+    <div class="login-nav">
+        <a href="index.html" class="nav-logo" style="font-size: 40px;">NETFLIX</a>
+    </div>
+
+    <div class="login-box">
+        <h1 class="login-title">Sign In</h1>
+        <form class="login-form">
+            <input type="email" placeholder="Email or phone number" class="login-input" required
+                value="user@example.com">
+            <input type="password" placeholder="Password" class="login-input" required value="password">
+            <button type="button" class="login-btn" onclick="window.location.href='profiles.html'">Sign In</button>
+            <div class="login-help">
+                <div>
+                    <input type="checkbox" checked> <label>Remember me</label>
+                </div>
+                <a href="#" style="color: #b3b3b3; text-decoration: none;">Need help?</a>
+            </div>
+        </form>
+        <div class="login-signup-now">
+            New to Netflix? <span onclick="window.location.href='index.html'">Sign up now</span>.
+        </div>
+        <div style="margin-top: 20px; font-size: 13px; color: #8c8c8c;">
+            This page is protected by Google reCAPTCHA by Antigravity to ensure you're not a bot. <span
+                style="color: blue;">Learn more</span>.
+        </div>
+    </div>
+
+</body>
+
+</html>
